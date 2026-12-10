@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' version '8.10.1' }
+android {
+  namespace 'tr.emre.bmwiptv'
+  compileSdk 36
+  defaultConfig { applicationId 'tr.emre.bmwiptv'; minSdk 26; targetSdk 35; versionCode 100; versionName '1.0.0'; ndk { abiFilters 'arm64-v8a' } }
+  sourceSets { main { manifest.srcFile 'AndroidManifest.xml'; java.srcDirs = ['src']; res.srcDirs = ['res']; assets.srcDirs = ['assets'] }; debug { manifest.srcFile 'DebugManifest.xml'; java.srcDirs = ['debug-src'] } }
+  def privateKey = file(System.getenv('BMW_KEYSTORE') ?: '../.private/signing/bmw-iptv-release.jks')
+  def privatePassword = file('../.private/signing/password')
+  def keyPasswordValue = System.getenv('BMW_KEYSTORE_PASSWORD') ?: (privatePassword.exists() ? privatePassword.text.trim() : '')
+  signingConfigs {
+    if (privateKey.exists() && keyPasswordValue) {
+      personal { storeFile privateKey; storePassword keyPasswordValue; keyAlias System.getenv('BMW_KEY_ALIAS') ?: 'bmw-iptv'; keyPassword System.getenv('BMW_KEY_PASSWORD') ?: keyPasswordValue }
+    }
+  }
+  buildTypes {
+    debug { if (signingConfigs.findByName('personal')) signingConfig signingConfigs.personal }
+    release { if (signingConfigs.findByName('personal')) signingConfig signingConfigs.personal; debuggable false; minifyEnabled false }
+  }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+  implementation files('lib/aauto.aar')
+  implementation 'androidx.fragment:fragment:1.8.9'
+  implementation 'androidx.recyclerview:recyclerview:1.4.0'
+  implementation 'org.nanohttpd:nanohttpd:2.3.1'
+  implementation 'androidx.media3:media3-exoplayer:1.11.1'
+  implementation 'androidx.media3:media3-exoplayer-hls:1.11.1'
+  implementation 'io.github.anilbeesetti:nextlib-media3ext:1.11.1-0.16.0'
+}

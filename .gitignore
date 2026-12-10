@@ -1,0 +1,17 @@
+node_modules/
+android/build/
+android/.gradle/
+android/assets/web/
+android/local.properties
+.private/
+test-results/
+playwright-report/
+*.tsbuildinfo
+release/
+
+.DS_Store
+*.jks
+*.keystore
+.env
+.env.*
+validation/reference.json

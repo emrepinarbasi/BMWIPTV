@@ -1,0 +1,10 @@
+<resources>
+  <style name="KareTheme" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#EFF8FF</item>
+    <item name="android:statusBarColor">#EFF8FF</item>
+    <item name="android:navigationBarColor">#EFF8FF</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:windowLightNavigationBar">true</item>
+    <item name="android:fontFamily">sans</item>
+  </style>
+</resources>

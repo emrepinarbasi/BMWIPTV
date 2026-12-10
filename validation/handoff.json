@@ -1,0 +1,27 @@
+{
+  "limits": "Android API 35 debug projection harness; no real Android Auto host/vehicle or Premium account tested.",
+  "carDetected": true,
+  "videoHandoff": true,
+  "videoSize": "854x480",
+  "freshWorkspace": true,
+  "phoneRemoteIndicator": true,
+  "remotePause": true,
+  "remotePlay": true,
+  "channelSwitch": true,
+  "phoneBackKeepsCarPlaying": true,
+  "movieHandoff": true,
+  "foregroundService": true,
+  "episodeHandoff": true,
+  "youtubePhoneIsolated": true,
+  "youtubeRouted": true,
+  "youtubeCarIsolated": true,
+  "youtubePlayback": true,
+  "youtubeState": {
+    "title": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film - YouTube",
+    "video": {
+      "time": 1.490904,
+      "ready": 4,
+      "paused": false
+    }
+  }
+}

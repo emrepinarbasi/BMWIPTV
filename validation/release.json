@@ -1,0 +1,13 @@
+{
+  "package": "tr.emre.bmwiptv",
+  "version": "1.0.0",
+  "sha256": "f740b49173e8b977df38788d4fb615bebb6fb76b85c23908212a2da2b8201c21",
+  "bytes": 12819798,
+  "certificateSha256": "6a16ca35412f3e31cd906b8e8d9d86ff41335dc4710e242a35789c911905520b",
+  "differentFromReferenceCertificate": true,
+  "referenceSourcesUnchanged": true,
+  "projectionServicePresent": true,
+  "debugHarnessAbsent": true,
+  "webAssetsMatch": true,
+  "differentFromKareCertificate": true
+}

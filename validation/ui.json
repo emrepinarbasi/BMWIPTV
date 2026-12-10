@@ -1,0 +1,9 @@
+{
+  "tests": 3,
+  "passed": 3,
+  "viewports": [
+    "390x844",
+    "800x480"
+  ],
+  "scope": "Chromium mocked native bridge; separate API35 native harness recorded in handoff.json"
+}

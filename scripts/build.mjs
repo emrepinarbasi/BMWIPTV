@@ -1,0 +1,12 @@
+import {execFileSync} from 'node:child_process';
+import fs from 'node:fs';
+const run=(cmd,args,options={})=>execFileSync(cmd,args,{stdio:'inherit',...options});
+const mode=process.argv.includes('--debug')?'Debug':'Release';
+run('npm',['run','build']);fs.renameSync('android/assets/web/iptv.html','android/assets/web/index.html');
+let java=process.env.BMW_JAVA_HOME || process.env.JAVA_HOME;
+if(!process.env.BMW_JAVA_HOME&&process.platform==='darwin')java=execFileSync('/usr/libexec/java_home',['-v','21'],{encoding:'utf8'}).trim();
+run(process.platform==='win32'?'android/gradlew.bat':'./android/gradlew',['-p','android','assemble'+mode,'--console=plain'],{env:{...process.env,...(java?{JAVA_HOME:java}:{})}});
+const folder='android/build/outputs/apk/'+mode.toLowerCase();
+const apk=fs.readdirSync(folder).find(x=>x.endsWith('.apk')&&!x.includes('unsigned'));
+if(!apk)throw Error('Signed APK unavailable. Configure BMW_KEYSTORE and signing environment variables.');
+fs.mkdirSync('release',{recursive:true});fs.copyFileSync(folder+'/'+apk,`release/BMW-IPTV-v1.0.0${mode==='Debug'?'-debug':''}.apk`);
