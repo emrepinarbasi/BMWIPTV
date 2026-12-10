@@ -4,9 +4,23 @@ Canlı IPTV, film, dizi ve YouTube için Android uygulaması. Kullanıcının IP
 
 **APK:** [Son sürümü indir](https://github.com/emrepinarbasi/BMWIPTV/releases/latest). Paket: `tr.emre.bmwiptv`, sürüm: **1.0.0**, Android 8+ (ARM64). Kare ve IPTV uygulamalarının yanında kurulabilir. Kaynak hesabını bu uygulamada ayrıca bağlaman gerekir.
 
+## KingInstaller ile kurulum
+
+**Android Auto kullanımı için BMWIPTV APK’sını KingInstaller üzerinden yükleyin.**
+
+- [KingInstaller indir — geliştiricinin GitHub Releases sayfası](https://github.com/fcaronte/KingInstaller/releases/latest)
+- [KingInstaller kaynak kodu ve kurulum rehberi](https://github.com/fcaronte/KingInstaller)
+- [BMWIPTV APK indir](https://github.com/emrepinarbasi/BMWIPTV/releases/download/v1.0.0/BMW-IPTV-v1.0.0.apk)
+
+1. KingInstaller’ı yukarıdaki geliştirici sayfasının **Assets** bölümündeki APK’dan kurun.
+2. BMWIPTV APK’sını indirin; KingInstaller içinden bu dosyayı seçip yükleyin. Telefonunuza uygun kurulum yöntemi için KingInstaller’ın kendi rehberini izleyin.
+3. Android Auto geliştirici ayarlarında **Bilinmeyen kaynaklar** seçeneğini açın, bağlantıyı yeniden kurun ve başlatıcıdan **BMW IPTV**’yi seçin.
+
+KingInstaller, Google’ın resmî bir ürünü değildir; yukarıdaki bağlantı KingInstaller geliştiricisinin dağıtım sayfasıdır. Kurulumun Android Auto’da görünürlük sağlaması telefon ve Android Auto sürümüne bağlıdır; tüm cihazlarda çalışma garantisi yoktur.
+
 ## Telefondan seç, Android Auto’da oynat
 
-1. BMW IPTV’yi telefona kur, IPTV kaynağına bağlan.
+1. BMW IPTV’yi yukarıdaki KingInstaller adımlarıyla telefona kur, IPTV kaynağına bağlan.
 2. Android Auto başlatıcısından **BMW IPTV** ekranını aç.
 3. Telefonda BMW IPTV’den bir kanal, film veya dizi bölümü seç. Uygulama, görüntü ve sesi açık olan Android Auto ekranındaki oynatıcıya aktarır. Telefon seçim ve kumanda ekranına dönüşür.
 4. Telefonda önceki/sonraki içerik, duraklatma ve devam ettirme kontrollerini kullanabilirsin. Telefondaki oynatıcıdan geri dönmek, araçtaki yayını durdurmaz.
@@ -16,7 +30,7 @@ Android Auto’da BMW IPTV açık değilse seçimler telefonda oynar. Uygulama a
 
 ## Android Auto kurulumu ve sınırlar
 
-Bu proje, özel/eski projection SDK’sını kullanır; Google Play tarafından onaylanmış resmî bir Android Auto video uygulaması değildir. Android Auto’nun uygulama kabulü telefon, sürüm ve kurulum kaynağına bağlıdır. Geliştirici ayarlarındaki **Bilinmeyen kaynaklar** seçeneği tek başına görünürlüğü garanti etmez. Önceki Kare kurulumu bu telefonda KingInstaller ile listede görünmüştü; BMW IPTV için de aynı kurulum yöntemi gerekebilir.
+Bu proje, özel/eski projection SDK’sını kullanır; Google Play tarafından onaylanmış resmî bir Android Auto video uygulaması değildir. Android Auto’nun uygulama kabulü telefon, sürüm ve kurulum kaynağına bağlıdır. Geliştirici ayarlarındaki **Bilinmeyen kaynaklar** seçeneği tek başına görünürlüğü garanti etmez. BMWIPTV’nin Android Auto kurulumu için yukarıdaki KingInstaller adımlarını izleyin.
 
 Kanalın yalnız sesi yerine görüntü ve sesi birlikte oynatan Media3/TextureView yolu korunur. Bununla birlikte bu sürüm **gerçek Android Auto alıcısında veya araçta henüz doğrulanmadı**. Emülatör testleri Android Auto’nun uygulamayı kabul ettiğini kanıtlamaz.
 
